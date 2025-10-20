@@ -1,0 +1,273 @@
+layout: {zmk_keyboard: forager}
+layers:
+  ColemakDH:
+  - Q
+  - {t: W, s: Win Prev}
+  - F
+  - {t: P, s: ↹}
+  - B
+  - J
+  - L
+  - U
+  - Y
+  - ;
+  - A
+  - {t: R, h: Symbol}
+  - {t: S, h: Numeric}
+  - {t: T, h: Navigation}
+  - G
+  - M
+  - N
+  - {t: E, h: Numeric}
+  - {t: I, h: Symbol}
+  - O
+  - Z
+  - {t: X, h: LEFT CONTROL}
+  - {t: C, h: LEFT ALT}
+  - {t: D, h: LEFT GUI}
+  - V
+  - K
+  - {t: H, h: LEFT GUI}
+  - {t: ',', h: LEFT ALT}
+  - {t: ., h: LEFT CONTROL}
+  - /
+  - LEFT ALT
+  - {t: ␣, h: System}
+  - {t: BACKSPACE, h: Function}
+  - {t: LEFT SHIFT, h: sticky, s: Caps Word}
+  Qwerty:
+  - Q
+  - {t: W, s: Win Prev}
+  - E
+  - {t: R, s: ↹}
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - A
+  - {t: S, h: Symbol}
+  - {t: D, h: Numeric}
+  - {t: F, h: Navigation}
+  - G
+  - H
+  - J
+  - {t: K, h: Numeric}
+  - {t: L, h: Symbol}
+  - ;
+  - Z
+  - {t: X, h: LEFT CONTROL}
+  - {t: C, h: LEFT ALT}
+  - {t: V, h: LEFT GUI}
+  - B
+  - N
+  - {t: M, h: LEFT GUI}
+  - {t: ',', h: LEFT ALT}
+  - {t: ., h: LEFT CONTROL}
+  - /
+  - LEFT ALT
+  - {t: ␣, h: System}
+  - {t: BACKSPACE, h: Function}
+  - {t: LEFT SHIFT, h: sticky, s: Caps Word}
+  Navigation:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Sft+←
+  - Ctl+←
+  - Sft+UP ARROW
+  - Ctl+→
+  - Sft+→
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ←
+  - ↓
+  - UP ARROW
+  - →
+  - '&select_line'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Ctl+BACKSPACE
+  - Sft+↓
+  - Ctl+DELETE
+  - ''
+  - ''
+  - ''
+  - Ctl+BACKSPACE
+  - Ctl+DELETE
+  Function:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - F7
+  - F8
+  - F9
+  - F12
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - F4
+  - F5
+  - F6
+  - F11
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - F1
+  - F2
+  - F3
+  - F10
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  Numeric:
+  - ''
+  - '7'
+  - '8'
+  - '9'
+  - ''
+  - ''
+  - '7'
+  - '8'
+  - '9'
+  - ''
+  - '0'
+  - '4'
+  - {t: '5', type: held}
+  - '6'
+  - '&zeroes'
+  - '&zeroes'
+  - '4'
+  - '5'
+  - '6'
+  - '0'
+  - ''
+  - '1'
+  - '2'
+  - '3'
+  - ''
+  - ''
+  - '1'
+  - '2'
+  - '3'
+  - ''
+  - ''
+  - ␣
+  - ⌫
+  - DELETE
+  Symbol:
+  - '`'
+  - '@'
+  - '{'
+  - '}'
+  - '%'
+  - $
+  - '?'
+  - /
+  - \
+  - '&start_comment'
+  - ^
+  - {t: '#', type: held}
+  - +
+  - '='
+  - '*'
+  - '!'
+  - ':'
+  - '~'
+  - '|'
+  - ''
+  - '-'
+  - '&'
+  - ''''
+  - '"'
+  - _
+  - _
+  - <
+  - '>'
+  - ''
+  - ''
+  - ''
+  - ␣
+  - BACKSPACE
+  - DELETE
+  System:
+  - Right Click
+  - Scroll ↑
+  - ↹
+  - Scroll ↓
+  - Left Click
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Home
+  - Cut
+  - Copy
+  - Ctl+V
+  - End
+  - Mouse ←
+  - Mouse ↓
+  - Mouse ↑
+  - Mouse →
+  - End
+  - '&select_all_copy'
+  - Select All
+  - Undo
+  - Ctl+Y
+  - '&select_all_paste'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - ''
+  - ''
+combos:
+- p: [16, 17, 18]
+  k: ⏎
+- p: [11, 12, 13]
+  k: ESCAPE
+- p: [1, 3]
+  k: '['
+- p: [6, 8]
+  k: ']'
+- p: [0, 4]
+  k: Gui+Sft+S
+- p: [8, 7, 6]
+  k: DELETE
+- p: [21, 23]
+  k: (
+- p: [26, 28]
+  k: )
+- p: [20, 29]
+  k: Alt+Ctl+DELETE
+- p: [14, 15]
+  k: Caps Word
+- p: [31, 32]
+  k: '&quertycolemak 1'
+  l: [Qwerty, ColemakDH]
+- p: [10, 19]
+  k: Lock
